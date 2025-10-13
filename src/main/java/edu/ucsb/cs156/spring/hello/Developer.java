@@ -16,7 +16,6 @@ public class Developer {
      */
 
     public static String getName() {
-
         return "William L.";
     }
 
