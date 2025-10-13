@@ -16,7 +16,7 @@ public class Developer {
      */
 
     public static String getName() {
-        return "William L.";
+        return "William";
     }
 
     /**
@@ -35,12 +35,12 @@ public class Developer {
     
     public static Team getTeam() {
         Team team = new Team("f25-16");
-        team.addMember("Omar A.");
-        team.addMember("Saqif A.");
-        team.addMember("Alex J.");
-        team.addMember("Quinn K.");
-        team.addMember("William L.");
-        team.addMember("Mihir S.");
+        team.addMember("Omar");
+        team.addMember("Saqif");
+        team.addMember("Alex");
+        team.addMember("Quinn");
+        team.addMember("William");
+        team.addMember("Mihir");
         return team;
     }
 }

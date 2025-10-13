@@ -22,7 +22,7 @@ public class DeveloperTest {
 
     @Test
     public void getName_returns_correct_name() {
-        assertEquals("William L.", Developer.getName());
+        assertEquals("William", Developer.getName());
     }
 
     @Test
@@ -39,11 +39,11 @@ public class DeveloperTest {
     @Test
     public void getTeam_returns_team_with_correct_members() {
         Team  t = Developer.getTeam();
-        assertTrue(t.getMembers().contains("Omar A."),"Team should contain Omar A.");
-        assertTrue(t.getMembers().contains("Saqif A."),"Team should contain Saqif A.");
-        assertTrue(t.getMembers().contains("Alex J."),"Team should contain Alex J.");
-        assertTrue(t.getMembers().contains("Quinn K."),"Team should contain Quinn K.");
-        assertTrue(t.getMembers().contains("William L."),"Team should contain William L.");
-        assertTrue(t.getMembers().contains("Mihir S."),"Team should contain Mihir S.");
+        assertTrue(t.getMembers().contains("Omar"),"Team should contain Omar.");
+        assertTrue(t.getMembers().contains("Saqif"),"Team should contain Saqif.");
+        assertTrue(t.getMembers().contains("Alex"),"Team should contain Alex.");
+        assertTrue(t.getMembers().contains("Quinn"),"Team should contain Quinn.");
+        assertTrue(t.getMembers().contains("William"),"Team should contain William.");
+        assertTrue(t.getMembers().contains("Mihir"),"Team should contain Mihir.");
     }
 }
