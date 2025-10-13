@@ -39,11 +39,11 @@ public class DeveloperTest {
     @Test
     public void getTeam_returns_team_with_correct_members() {
         Team  t = Developer.getTeam();
-        assertTrue(t.getMembers().contains("Omar"),"Team should contain Omar.");
-        assertTrue(t.getMembers().contains("Saqif"),"Team should contain Saqif.");
+        assertTrue(t.getMembers().contains("Omar Ahmed"),"Team should contain Omar.");
+        assertTrue(t.getMembers().contains("Saqif Ayaan"),"Team should contain Saqif.");
         assertTrue(t.getMembers().contains("Alex"),"Team should contain Alex.");
-        assertTrue(t.getMembers().contains("Quinn"),"Team should contain Quinn.");
-        assertTrue(t.getMembers().contains("William"),"Team should contain William.");
+        assertTrue(t.getMembers().contains("Quinn Theodore Roger"),"Team should contain Quinn.");
+        assertTrue(t.getMembers().contains("William Paul"),"Team should contain William.");
         assertTrue(t.getMembers().contains("Mihir"),"Team should contain Mihir.");
     }
 }

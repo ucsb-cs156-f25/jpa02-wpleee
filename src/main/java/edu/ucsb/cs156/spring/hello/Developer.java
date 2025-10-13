@@ -35,11 +35,11 @@ public class Developer {
     
     public static Team getTeam() {
         Team team = new Team("f25-16");
-        team.addMember("Omar");
-        team.addMember("Saqif");
+        team.addMember("Omar Ahmed");
+        team.addMember("Saqif Ayaan");
         team.addMember("Alex");
-        team.addMember("Quinn");
-        team.addMember("William");
+        team.addMember("Quinn Theodore Roger");
+        team.addMember("William Paul");
         team.addMember("Mihir");
         return team;
     }
