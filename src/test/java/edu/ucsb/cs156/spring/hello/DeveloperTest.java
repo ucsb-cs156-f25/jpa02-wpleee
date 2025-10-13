@@ -41,7 +41,7 @@ public class DeveloperTest {
         Team  t = Developer.getTeam();
         assertTrue(t.getMembers().contains("Omar A."),"Team should contain Omar A.");
         assertTrue(t.getMembers().contains("Saqif A."),"Team should contain Saqif A.");
-        assertTrue(t.getMembers().contains("Alex Jeong"),"Team should contain Alex Jeong");
+        assertTrue(t.getMembers().contains("Alex J."),"Team should contain Alex J.");
         assertTrue(t.getMembers().contains("Quinn K."),"Team should contain Quinn K.");
         assertTrue(t.getMembers().contains("William L."),"Team should contain William L.");
         assertTrue(t.getMembers().contains("Mihir S."),"Team should contain Mihir S.");
